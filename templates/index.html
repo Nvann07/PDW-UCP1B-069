@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Community - Komunitas Teknologi Indonesia</title>
+
+    </head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="nav-brand">💻 Tech Community</a>
+            <ul class="nav-menu">
+                <li><a href="#" onclick="showSection('home')">Beranda</a></li>
+                <li><a href="#" onclick="showSection('about')">Tentang</a></li>
+                <li><a href="#" onclick="showSection('members')">Anggota</a></li>
+                <li><a href="#" onclick="showSection('gallery')">Galeri</a></li>
+                <li><a href="#" onclick="showSection('contact')">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="container">
+            <h1>🚀 Selamat Datang di Tech Community</h1>
+            <p>Bergabunglah dengan komunitas teknologi terbesar untuk belajar, berbagi, dan berkembang bersama</p>
+            <button class="btn btn-primary" onclick="showSection('members')">Daftar Sekarang</button>
+            <button class="btn btn-secondary" onclick="showSection('about')">Pelajari Lebih Lanjut</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <main>
+            <!-- Home Section -->
+            <section id="home" class="section active">
+                <h2 style="color: var(--primary-color); text-align: center; margin-bottom: 2rem;">Selamat Datang di Tech Community</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Tech Community adalah komunitas yang didirikan untuk menyatukan para profesional dan enthusiast di bidang teknologi. Kami percaya pada kekuatan kolaborasi dan knowledge sharing dalam mendorong inovasi.</p>
+                        <div class="about-features">
+                            <div class="feature">
+                                <div class="feature-icon">📚</div>
+                                <div class="feature-text">
+                                    <h3>Pembelajaran Berkelanjutan</h3>
+                                    <p>Akses ke workshop, webinar, dan materi pembelajaran</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <div class="feature-icon">🤝</div>
+                                <div class="feature-text">
+                                    <h3>Networking</h3>
+                                    <p>Bertemu dengan profesional dan enthusiast teknologi</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <div class="feature-icon">🎯</div>
+                                <div class="feature-text">
+                                    <h3>Proyek Kolaboratif</h3>
+                                    <p>Kerjakan proyek menarik bersama anggota lainnya</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                            <h3>Komunitas Teknologi</h3>
+                            <p style="margin-top: 1rem;">Bergabunglah dengan ribuan anggota aktif</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <h2 style="color: var(--primary-color); text-align: center; margin-bottom: 2rem;">Tentang Tech Community</h2>
+                <div style="line-height: 1.8; color: #6b7280; text-align: justify;">
+                    <p style="margin-bottom: 1rem;">Tech Community adalah wadah bagi para profesional, developer, designer, dan teknisi untuk berbagi pengetahuan, pengalaman, dan best practices dalam industri teknologi. Kami berkomitmen untuk menciptakan lingkungan yang inklusif dan mendukung pertumbuhan karir setiap anggota.</p>
+                    
+                    <h3 style="color: var(--primary-color); margin: 1.5rem 0 0.75rem 0;">Visi Kami:</h3>
+                    <p style="margin-bottom: 1rem;">Menjadi komunitas teknologi terdepan yang menginspirasi inovasi, kolaborasi, dan pertumbuhan profesional di Indonesia.</p>
+
+                    <h3 style="color: var(--primary-color); margin: 1.5rem 0 0.75rem 0;">Misi Kami:</h3>
+                    <ul style="margin-left: 2rem; margin-bottom: 1rem;">
+                        <li>Menyediakan platform untuk berbagi pengetahuan dan pengalaman</li>
+                        <li>Memfasilitasi networking dan kolaborasi antar profesional</li>
+                        <li>Mendukung pengembangan skill dan karir anggota komunitas</li>
+                        <li>Menciptakan ekosistem teknologi yang sehat dan inklusif</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Members Section -->
+            <section id="members" class="section">
+                <h2 style="color: var(--primary-color); text-align: center; margin-bottom: 2rem;">Manajemen Anggota</h2>
+                
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="showTab('register-tab')">Daftar Anggota Baru</button>
+                    <button class="tab-btn" onclick="showTab('list-tab')">Daftar Anggota</button>
+                </div>
+
+                <!-- Register Form -->
+                <div id="register-tab" class="tab-content">
+                    <div class="form-container">
+                        <h2>📝 Daftar Menjadi Anggota</h2>
+                        <div id="alertMessage" class="alert"></div>
+                        
+                        <form id="memberForm">
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text" id="name" placeholder="Masukkan nama lengkap Anda" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="Masukkan email Anda" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Nomor Telepon</label>
+                                <input type="tel" id="phone" placeholder="Masukkan nomor telepon Anda" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="expertise">Keahlian/Bidang</label>
+                                <select id="expertise" required>
+                                    <option value="">Pilih bidang keahlian Anda</option>
+                                    <option value="Web Development">Web Development</option>
+                                    <option value="Mobile Development">Mobile Development</option>
+                                    <option value="Data Science">Data Science</option>
+                                    <option value="Cloud Computing">Cloud Computing</option>
+                                    <option value="AI & Machine Learning">AI & Machine Learning</option>
+                                    <option value="Cybersecurity">Cybersecurity</option>
+                                    <option value="UI/UX Design">UI/UX Design</option>
+                                    <option value="Lainnya">Lainnya</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="experience">Pengalaman (Tahun)</label>
+                                <input type="number" id="experience" placeholder="Masukkan pengalaman Anda dalam tahun" min="0" required>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-success">Daftar</button>
+                                <button type="reset" class="btn btn-primary" style="background: #9ca3af;">Reset</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Members List -->
+                <div id="list-tab" class="tab-content" style="display: none;">
+                    <div class="members-container">
+                        <div id="membersList" class="members-list">
+                            <div class="empty-message">Belum ada anggota terdaftar. Silakan daftar untuk menjadi anggota pertama!</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gallery Section -->
+            <section id="gallery" class="section">
+                <div class="gallery">
+               
+                    <div class="gallery-grid">
+                        <div class="gallery-item">
+                          
+                                🎓
+                            </div>
+                            <div class="gallery-overlay">
+                                <p>Workshop & Seminar</p>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item">
+                          
+                            <div class="gallery-overlay">
+                                <p>Peluncuran Proyek</p>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item">
+                           
+                            <div class="gallery-overlay">
+                                <p>Penghargaan & Kompetisi</p>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item">
+                           
+                            <div class="gallery-overlay">
+                                <p>Acara Komunitas</p>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item">
+                           
+                            <div class="gallery-overlay">
+                                <p>Inovasi & Kreativitas</p>
+                            </div>
+                        </div>
+
+                        <div class="gallery-item">
+                           
+                            <div class="gallery-overlay">
+                                <p>Kolaborasi Tim</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section">
+                <h2 style="color: var(--primary-color); text-align: center; margin-bottom: 2rem;">📞 Hubungi Kami</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;">📍</div>
+                        <h3>Lokasi</h3>
+                        <p>Jakarta, Indonesia</p>
+                    </div>
+                    <div class="contact-item">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;">📧</div>
+                        <h3>Email</h3>
+                        <p>info@techcommunity.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;">📱</div>
+                        <h3>Telepon</h3>
+                        <p>+62 812-3456-7890</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Tech Community. All rights reserved.</p>
+        <p>Bergabunglah dengan kami dalam menciptakan masa depan teknologi Indonesia</p>
+    </footer>
+    </body>
+</html>
